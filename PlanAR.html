@@ -4,10 +4,48 @@
     <meta charset="UTF-8">
     <title>Eventos</title>
     <style>
-        
+
+        .contenedor {
+            display: flex;
+            gap: 20px;
+        }
+
+        .tarjeta {
+            background-color: lightblue;
+            border-radius: 10px;
+            box-shadow: 2px 2px 5px gray;
+            padding: 15px;
+            width: 200px;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .tarjeta:hover {
+            transform: scale(1.05);
+        }
+
     </style>
 </head>
 <body>
+    <div class="contenedor">
 
+    <div class="tarjeta">
+        <h3>Festival de Música</h3>
+        <p>Fecha: 15/08/2026</p>
+        <p>Lugar: Córdoba Capital</p>
+    </div>
+
+    <div class="tarjeta">
+        <h3>Feria Tecnológica</h3>
+        <p>Fecha: 10/09/2026</p>
+        <p>Lugar: Centro de Convenciones</p>
+    </div>
+
+    <div class="tarjeta">
+        <h3>Maratón Solidaria</h3>
+        <p>Fecha: 05/10/2026</p>
+        <p>Lugar: Parque Sarmiento</p>
+    </div>
+    
 </body>
 </html>
