@@ -67,14 +67,34 @@
     
     <br>
 
-    <button>Mostrar categorías</button>
+    <button onclick="mostrar()">Mostrar categorías</button>
     <button>Volver al inicio</button>
 
+    <br>
+
+    <div id="categorias"></div>
+
     <script>
+
         function reservar() {
             document.getElementById("mensaje").textContent =
                 "Reserva realizada correctamente";
         }
+
+        function mostrar() {
+
+            let categorias = ["Conciertos", "Ferias", "Deportes"];
+
+            let d = document.getElementById("categorias");
+
+            d.innerHTML = "";
+
+            for (let i = 0; i < categorias.length; i++) {
+                d.innerHTML += categorias[i] + "<br>";
+            }
+
+        }
+
     </script>
 
 </body>
