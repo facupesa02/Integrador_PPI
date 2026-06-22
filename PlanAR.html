@@ -17,35 +17,65 @@
             padding: 15px;
             width: 200px;
             transition: 0.3s;
-            cursor: pointer;
         }
 
         .tarjeta:hover {
             transform: scale(1.05);
         }
 
+        button {
+            margin-top: 10px;
+            cursor: pointer;
+        }
+
     </style>
 </head>
 <body>
+
+    <h1>Eventos 2026</h1>
+
+    <p>Descubre los próximos eventos disponibles y reserva tu lugar.</p>
+
     <div class="contenedor">
 
-    <div class="tarjeta">
-        <h3>Festival de Música</h3>
-        <p>Fecha: 15/08/2026</p>
-        <p>Lugar: Córdoba Capital</p>
+        <div class="tarjeta">
+            <h3>Festival de Música</h3>
+            <p>Fecha: 15/08/2026</p>
+            <p>Lugar: Córdoba Capital</p>
+            <button onclick="reservar()">Reservar lugar</button>
+        </div>
+
+        <div class="tarjeta">
+            <h3>Feria Tecnológica</h3>
+            <p>Fecha: 10/09/2026</p>
+            <p>Lugar: Centro de Convenciones</p>
+            <button onclick="reservar()">Reservar lugar</button>
+        </div>
+
+        <div class="tarjeta">
+            <h3>Maratón Solidaria</h3>
+            <p>Fecha: 05/10/2026</p>
+            <p>Lugar: Parque Sarmiento</p>
+            <button onclick="reservar()">Reservar lugar</button>
+        </div>
+        
     </div>
 
-    <div class="tarjeta">
-        <h3>Feria Tecnológica</h3>
-        <p>Fecha: 10/09/2026</p>
-        <p>Lugar: Centro de Convenciones</p>
-    </div>
+    <br>
 
-    <div class="tarjeta">
-        <h3>Maratón Solidaria</h3>
-        <p>Fecha: 05/10/2026</p>
-        <p>Lugar: Parque Sarmiento</p>
-    </div>
+    <div id="mensaje"></div>
     
+    <br>
+
+    <button>Mostrar categorías</button>
+    <button>Volver al inicio</button>
+
+    <script>
+        function reservar() {
+            document.getElementById("mensaje").textContent =
+                "Reserva realizada correctamente";
+        }
+    </script>
+
 </body>
 </html>
